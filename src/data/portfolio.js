@@ -17,27 +17,27 @@ export const portfolio = {
 
   projects: [
     {
-      title: 'TaskFlow',
+      title: 'School Management Dashboard',
       description:
-        'A full-stack Kanban board with real-time drag-and-drop, team collaboration, and role-based access control. Built with WebSockets for live updates.',
-      tech: ['React', 'Node.js', 'MongoDB', 'Socket.io', 'Tailwind CSS'],
-      github: 'https://github.com/chhanda140/',
+        'A responsive admin dashboard for managing school data including students, teachers, and classes. Built with Next.js App Router and TypeScript.',
+      tech: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+      github: 'https://github.com/chhanda140/school-management-dashboard',
       live: '#',
     },
     {
-      title: 'ShopSmart',
+      title: 'Full Stack Web App',
       description:
-        'A modern e-commerce platform with product catalog, cart management, Stripe payment integration, and a full admin dashboard.',
-      tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'Stripe', 'Prisma'],
-      github: 'https://github.com/chhanda140/',
+        'A complete full-stack app with JWT authentication, protected routes, and a dashboard featuring full CRUD operations for leads, tasks, and users.',
+      tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT'],
+      github: 'https://github.com/chhanda140/fullstack-app',
       live: '#',
     },
     {
-      title: 'DevBlog',
+      title: 'Smart Bookmark App',
       description:
-        'A developer-focused blogging engine with MDX support, syntax highlighting, tag filtering, and RSS feed generation. Deployed on Vercel.',
-      tech: ['Next.js', 'MDX', 'Tailwind CSS', 'Vercel'],
-      github: 'https://github.com/chhanda140/',
+        'A full-stack bookmark manager with Google OAuth, real-time sync across browser tabs via Supabase Realtime, and per-user data isolation using Row Level Security.',
+      tech: ['Next.js', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Vercel'],
+      github: 'https://github.com/chhanda140/smart-bookmark',
       live: '#',
     },
   ],
