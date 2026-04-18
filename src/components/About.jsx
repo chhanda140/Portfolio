@@ -34,6 +34,13 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
+            <div className="flex justify-center mb-6">
+              <img
+                src="/Profile.jpeg"
+                alt={portfolio.name}
+                className="w-32 h-32 rounded-2xl object-cover object-top border border-gray-700"
+              />
+            </div>
             <p className="text-gray-400 text-base leading-relaxed mb-8">{portfolio.bio}</p>
             <div className="flex flex-wrap gap-3">
               <a
@@ -51,6 +58,14 @@ export default function About() {
                 className="px-4 py-2 rounded-lg bg-gray-800/60 border border-gray-700 text-gray-300 text-sm font-medium hover:border-indigo-500/50 hover:text-indigo-400 transition-all duration-200"
               >
                 LinkedIn →
+              </a>
+              <a
+                href={portfolio.instagram}
+                target="_blank"
+                rel="noreferrer"
+                className="px-4 py-2 rounded-lg bg-gray-800/60 border border-gray-700 text-gray-300 text-sm font-medium hover:border-indigo-500/50 hover:text-indigo-400 transition-all duration-200"
+              >
+                Instagram →
               </a>
             </div>
           </motion.div>

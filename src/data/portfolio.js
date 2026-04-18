@@ -6,6 +6,7 @@ export const portfolio = {
   email: 'chhandabehera140@gmail.com',
   github: 'https://github.com/chhanda140/',
   linkedin: 'https://www.linkedin.com/in/chhandabehera/',
+  instagram: 'https://www.instagram.com/hey.chhanda/',
   resume: '#',
 
   skills: [
